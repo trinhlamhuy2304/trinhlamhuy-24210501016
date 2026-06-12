@@ -42,8 +42,8 @@ midterm-project/
 └── AI_USAGE.md
 ```
 
-## 6. Link website
-> **GitHub Pages:** 
+## 6. Link 
+> GitHub Pages: https://github.com/trinhlamhuy2304/trinhlamhuy-24210501016
 
 7. Ảnh giao diện
 _(Thêm ảnh chụp màn hình sau khi hoàn thành deploy)_
