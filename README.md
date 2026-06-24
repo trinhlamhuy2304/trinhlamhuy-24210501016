@@ -46,7 +46,6 @@ midterm-project/
 > GitHub Pages: https://github.com/trinhlamhuy2304/trinhlamhuy-24210501016
 
 7. Ảnh giao diện
-_(Thêm ảnh chụp màn hình sau khi hoàn thành deploy)_
 
  8. Hướng dẫn chạy local
 1. Clone repo về máy
